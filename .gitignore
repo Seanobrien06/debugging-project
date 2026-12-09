@@ -1,4 +1,9 @@
-# Project exclude paths
-/.gradle/
-/build/
-/build/classes/kotlin/main/
+# IntelliJ / Gradle
+.idea/
+*.iml
+out/
+build/
+.gradle/
+.kotlin/
+local.properties
+.DS_Store
